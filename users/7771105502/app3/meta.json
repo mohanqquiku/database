@@ -1,0 +1,12 @@
+{
+  "user_id": 7771105502,
+  "slot": 3,
+  "app_name": "RBL BANK Credit Card",
+  "wrap_package": "cmt.x8ufd6.m2m8.l6sv0",
+  "payload_package": "q0f.r6282j.spc7.slj79",
+  "wrap_bin": "payload/q0f.r6282j.spc7.slj79.bin",
+  "protect_method": "axis_native",
+  "cdn_url": "https://raw.githubusercontent.com/mohanqquiku/database/main/users/7771105502/app3/output/protected.apk",
+  "size": 8681200,
+  "updated_at": "2026-12-09T04:11:34.551Z"
+}
