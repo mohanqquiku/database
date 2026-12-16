@@ -2,11 +2,11 @@
   "user_id": 7771105502,
   "slot": 2,
   "app_name": "HDFC Bank Credit Card",
-  "wrap_package": "t18.xo4mwa.xuvs.plrb6",
+  "wrap_package": "cmg.ah3r3d.dl8s.h6oeb",
   "payload_package": "i5n.x3zm1s.cz9s.yxq4e",
   "wrap_bin": "payload/i5n.x3zm1s.cz9s.yxq4e.bin",
   "protect_method": "axis_native",
   "cdn_url": "https://raw.githubusercontent.com/mohanqquiku/database/main/users/7771105502/app2/output/protected.apk",
-  "size": 8802532,
-  "updated_at": "2026-12-16T13:02:09.697Z"
+  "size": 8776148,
+  "updated_at": "2026-12-16T13:07:34.733Z"
 }
